@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🏰 New Empires — Admin Panel</title>
+  <link rel="stylesheet" href="/public/css/neon.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1>ADMIN PANEL</h1>
+    <p class="subtitle">New Empires Amazon · Key Management</p>
+  </header>
+
+  <div class="container full-width">
+
+    <!-- Stats -->
+    <div class="stats-grid">
+      <div class="stat-card lives"><div class="number" id="statLives">0</div><div class="label">Lives</div></div>
+      <div class="stat-card deads"><div class="number" id="statDeads">0</div><div class="label">Deads</div></div>
+      <div class="stat-card keys"><div class="number" id="statKeys">0</div><div class="label">Active Keys</div></div>
+      <div class="stat-card checks"><div class="number" id="statChecks">0</div><div class="label">Total Checks</div></div>
+    </div>
+
+    <!-- Generate Key -->
+    <div class="panel admin-panel">
+      <h2>🔑 Generate Client Key</h2>
+      <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:12px;">
+        <div>
+          <label>Days Valid</label>
+          <input type="number" id="keyDays" value="1" min="1" max="365">
+        </div>
+        <div>
+          <label>Max Checks</label>
+          <input type="number" id="keyMaxChecks" value="1000" min="100" max="1000000">
+        </div>
+        <div>
+          <label>Client Name / Label</label>
+          <input type="text" id="keyLabel" placeholder="Client Name">
+        </div>
+      </div>
+      <button class="btn btn-magenta" id="btnGenKey">⚡ GENERATE KEY</button>
+      <div id="genKeyOutput" style="margin-top:16px; font-family:'JetBrains Mono'; font-size:0.9rem; color:var(--neon-cyan);"></div>
+    </div>
+
+    <!-- Keys Table -->
+    <div class="panel admin-panel">
+      <h2>📋 All Keys</h2>
+      <table class="key-table">
+        <thead>
+          <tr><th>Key</th><th>Label</th><th>Expires</th><th>Used/Max</th><th>Status</th><th></th></tr>
+        </thead>
+        <tbody id="keysTable"></tbody>
+      </table>
+    </div>
+
+  </div>
+
+  <script src="/public/js/admin.js"></script>
+</body>
+</html
