@@ -9,7 +9,7 @@ enabled = true
 
 # If using Cloudflare Pages for static + this worker for API:
 # [pages]
-# project_name = "new-empires-amazon"
+# project_name = "newempireschkv4"
 
 # KV for rate limiting (optional)
 # [[kv_namespaces]]
