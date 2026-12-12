@@ -17,4 +17,4 @@ enabled = true
 # id = "5b9c28fc141341c7b21316c7daffa5f9"
 
 [vars]
-ORIGIN = "https://YOUR_VPS_IP:8080"
+ORIGIN = "http://YOUR_VPS_IP:8080"
